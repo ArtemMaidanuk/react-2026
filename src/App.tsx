@@ -1,10 +1,11 @@
 import './App.css'
+import CourseList from "./componets/course-list-component/course-list.tsx";
 
 function App() {
 
   return (
     <div>
-      hello world!
+     <CourseList/>
     </div>
   )
 }
