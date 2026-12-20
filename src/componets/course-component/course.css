@@ -1,0 +1,13 @@
+h2 {
+    font-size: 20px;
+    color: #831a1a;
+}
+p {
+    font-size: 16px;
+}
+.course-card {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 20px;
+    background: silver;
+}
